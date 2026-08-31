@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👋 Hi, I'm Sebastian!
 
-<!--
-**Sebadrianmac/Sebadrianmac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm from **Lithuania** and currently studying **Computer Science in Poland**.
 
-Here are some ideas to get you started:
+💻 I enjoy building things, experimenting with technology, and figuring out how things work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🔭 Currently working with **Python, Django, React & JavaScript**
+* 📊 Interested in **Data Analytics, Big Data & AI**
+* 🌱 Always learning and exploring new technologies
+
+## 🏋️ Beyond Coding
+
+When I'm away from the keyboard, you'll probably find me:
+
+* 🏋️ At the gym
+* 🏐 Playing volleyball
+* 🎵 Listening to music
